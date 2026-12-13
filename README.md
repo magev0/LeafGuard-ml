@@ -9,7 +9,6 @@ The project combines Deep Learning and Computer Vision techniques, using YOLOv8 
 ## Documentation & Resources
 
 * Full Project Documentation: [Google Docs](https://docs.google.com/document/d/11eoAMJHJyZ9cZ2btbNftsiTqk6MZY1tW/edit?usp=sharing&ouid=104399422118441291398&rtpof=true&sd=true)
-* API Documentation: [Postman](https://documenter.getpostman.com/view/40053537/2sB2cd5ydq#intro)
 
 ## ✨ Key Features
 
@@ -41,7 +40,7 @@ GreenNest is built on a modular architecture with a Node.js MVC core and a dedic
 | Hosting           | GCP Compute Engine, Nginx, Cloud Buckets   | App hosting, proxy, and storage for user-uploaded images            |
 | Database          | MongoDB                                    | Stores user data, scan history, and plant library                   |
 
-## 📐 System Architecture
+##  System Architecture
 
 The system follows a **Model-View-Controller (MVC)** design for the Node.js backend to ensure scalability, maintainability, and separation of concerns.
 
@@ -53,10 +52,11 @@ The system follows a **Model-View-Controller (MVC)** design for the Node.js back
 * **Triple model setup**: Processes images, performs detection, and returns results.
 
 ---
+* API Documentation: [Postman](https://documenter.getpostman.com/view/40053537/2sB2cd5ydq#intro)
 
 
 
-## 🖼 Screenshots
+##  OVERVIEW
 
 ### Species Library
 <img width="800" alt="Species Library" src="https://github.com/user-attachments/assets/ac8cd52e-e29f-4d50-9cdc-89f759a74656" />
