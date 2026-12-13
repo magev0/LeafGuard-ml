@@ -52,7 +52,6 @@ The system follows a **Model-View-Controller (MVC)** design for the Node.js back
 * **Triple model setup**: Processes images, performs detection, and returns results.
 
 ---
-* API Documentation: [Postman](https://documenter.getpostman.com/view/40053537/2sB2cd5ydq#intro)
 
 ## License & Contributions
 
