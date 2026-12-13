@@ -54,20 +54,18 @@ The system follows a **Model-View-Controller (MVC)** design for the Node.js back
 ---
 * API Documentation: [Postman](https://documenter.getpostman.com/view/40053537/2sB2cd5ydq#intro)
 
+## License & Contributions
+
+**LeafGuardML** is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+
+You are welcome to use, study, modify, and improve this project. However, contributions and derivative works must respect the original licensing terms.
+
+- **Attribution:** You must retain the original copyright notices and give appropriate credit to the original project.
+- **Modifications:** If you modify or improve LeafGuardML and distribute your modified version, you must make the corresponding source code available under GPL-3.0.
+- **Contributions:** Improvements and modifications are encouraged to be contributed back to the original repository through Pull Requests.
+- **Ownership:** You may not claim the original project, its existing implementation, or its authorship as your own.
+- **Branding:** The original project name, logo, and branding must not be used to misrepresent a fork as the official LeafGuardML project.
+
+Please respect the work behind the project and contribute to the open-source community rather than simply repackaging someone else's work.
 
 
-##  OVERVIEW
-
-### Species Library
-<img width="800" alt="Species Library" src="https://github.com/user-attachments/assets/ac8cd52e-e29f-4d50-9cdc-89f759a74656" />
-
-### Dashboard
-<img width="800" alt="Dashboard" src="https://github.com/user-attachments/assets/b2483a36-e017-4259-af3b-d6c9349ee839" />
-
-
-
-### Begin Scan / Upload Image
-<img width="800" alt="Begin Scan / Upload" src="https://github.com/user-attachments/assets/05bf2e8b-d2b9-43c4-bf45-5eb3d80f0374" />
-
-### Disease Remediations
-<img width="800" alt="Disease Remediations" src="https://github.com/user-attachments/assets/5c4e271f-2866-4465-8255-56780603bebd" />
