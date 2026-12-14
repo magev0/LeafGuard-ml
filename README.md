@@ -1,5 +1,5 @@
 
-![License](https://img.shields.io/github/license/magev0/LeafGuard-ml)   ![Last Commit](https://img.shields.io/github/last-commit/magev0/LeafGuard-ml)   ![Issues](https://img.shields.io/github/issues/magev0/LeafGuard-ml)   ![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/magev0/LeafGuard-ml/blob/main/LICENSE)   ![Last Commit](https://img.shields.io/github/last-commit/magev0/LeafGuard-ml)   ![Issues](https://img.shields.io/github/issues/magev0/LeafGuard-ml)   ![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
 
 # LeafGuard: A Deep Learning System for Plant Disease Detection & Management
 
