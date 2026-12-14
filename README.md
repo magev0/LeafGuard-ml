@@ -1,5 +1,8 @@
 
-
+![License](https://img.shields.io/github/license/magev0/LeafGuard-ml)
+![Last Commit](https://img.shields.io/github/last-commit/magev0/LeafGuard-ml)
+![Issues](https://img.shields.io/github/issues/magev0/LeafGuard-ml)
+![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
 # LeafGuard: A Deep Learning System for Plant Disease Detection & Management
 
 LeafGuard is an AI-powered plant health system designed to help farmers, agriculturists, and plant enthusiasts detect plant leaf diseases quickly and accurately.
