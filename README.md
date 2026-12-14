@@ -1,11 +1,9 @@
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](https://github.com/magev0/LeafGuard-ml/blob/main/LICENSE)   ![Last Commit](https://img.shields.io/github/last-commit/magev0/LeafGuard-ml)   ![Issues](https://img.shields.io/github/issues/magev0/LeafGuard-ml)   ![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
 
-# LeafGuard: A Deep Learning System for Plant Disease Detection & Management
+# LeafGuard: A Deep Learning System for Plant Disease Classification & Management
 
-LeafGuard is an AI-powered plant health system designed to help farmers, agriculturists, and plant enthusiasts detect plant leaf diseases quickly and accurately.
-
-The project combines Deep Learning and Computer Vision techniques, using YOLOv8 for disease detection and ResNet-50 for image classification. By analyzing images of plant leaves, LeafGuard automatically identifies potential diseases and provides an intelligent approach to plant health monitoring and early detection.
+LeafGuard is an intelligent plant health platform that combines deep learning-based disease classification with an extensive plant species library and AI-powered agricultural assistance. Beyond identifying plant diseases from leaf images, LeafGuard provides access to rich botanical information, integrating Wikipedia and four additional external knowledge sources through Trefle.
 
 ## Documentation & Resources
 
